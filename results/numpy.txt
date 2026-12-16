@@ -1,0 +1,2 @@
+n = 65536: relative L2 difference C (Stockham radix-4) vs numpy.fft.fft = 5.40e-16
+numpy 2.5.4 np.fft.fft: min 1015.61 us, median 1052.54 us, 4.981 GFLOPS

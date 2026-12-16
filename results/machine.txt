@@ -1,0 +1,6 @@
+date: Wed Dec 16 16:11:09 JST 2026
+Darwin 25.6.0 arm64
+Apple M3
+Mac15,12
+memory: 16 GiB
+Apple clang version 21.0.0 (clang-2100.3.34.2)

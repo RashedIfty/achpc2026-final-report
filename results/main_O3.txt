@@ -1,0 +1,13 @@
+n = 65536 (log2 n = 16), double complex, 1024.0 KiB per array
+FFT flop count 5 n log2 n = 5242880, DFT flop count 8 n^2 - 2 n = 34359607296
+
+method                         min [us]  median [us]    GFLOPS       vs DFT    rel.err
+direct DFT                    8144593.0    8569609.0     4.009            1      (ref)
+recursive radix-2               1288.25      1303.50     4.022        6574x   9.43e-15
+iterative radix-2                926.00       957.20     5.477        8953x   9.43e-15
+Stockham radix-2                 772.67       797.33     6.576       10748x   9.43e-15
+Stockham radix-4                 496.90       560.90     9.347       15278x   9.42e-15
+vDSP (incl. conversion)          745.50       819.75     6.396       10454x   9.42e-15
+vDSP (split format)              797.37      1023.00     5.125        8377x   9.42e-15
+
+round trip (Stockham radix-4, inverse via conjugation): rel.err = 4.43e-16

@@ -1,0 +1,16 @@
+n = 64:  formulas  DFT: 4n^2 = 16384 mul, 4n^2-2n = 16256 add;  radix-2 FFT: 2n log2 n = 768 mul, 3n log2 n = 1152 add
+  method                   real mul     real add        total
+  direct DFT                  16384        16256        32640
+  recursive radix-2             768         1152         1920
+  iterative radix-2             768         1152         1920
+  Stockham radix-2              768         1152         1920
+  Stockham radix-4              576         1056         1632
+
+n = 1024:  formulas  DFT: 4n^2 = 4194304 mul, 4n^2-2n = 4192256 add;  radix-2 FFT: 2n log2 n = 20480 mul, 3n log2 n = 30720 add
+  method                   real mul     real add        total
+  direct DFT                4194304      4192256      8386560
+  recursive radix-2           20480        30720        51200
+  iterative radix-2           20480        30720        51200
+  Stockham radix-2            20480        30720        51200
+  Stockham radix-4            15360        28160        43520
+

@@ -1,0 +1,20 @@
+OMP_NUM_THREADS=1
+  1024  packed+OpenMP          15       0.0667       0.0684      32.18    2.2e-15
+  2048  packed+OpenMP           3       0.5606       0.5626      30.64    3.0e-15
+  4096  packed+OpenMP           3       4.3309       4.5203      31.73    4.2e-15
+OMP_NUM_THREADS=2
+  1024  packed+OpenMP          20       0.0337       0.0338      63.72    2.2e-15
+  2048  packed+OpenMP           4       0.2710       0.2717      63.38    3.0e-15
+  4096  packed+OpenMP           3       2.2407       2.2649      61.33    4.2e-15
+OMP_NUM_THREADS=4
+  1024  packed+OpenMP          20       0.0173       0.0174     124.06    2.2e-15
+  2048  packed+OpenMP           6       0.1532       0.2010     112.10    3.0e-15
+  4096  packed+OpenMP           3       1.4786       1.8326      92.94    4.2e-15
+OMP_NUM_THREADS=6
+  1024  packed+OpenMP          20       0.0138       0.0208     156.08    2.2e-15
+  2048  packed+OpenMP           6       0.1379       0.1780     124.53    3.0e-15
+  4096  packed+OpenMP           3       1.4435       1.5740      95.20    4.2e-15
+OMP_NUM_THREADS=8
+  1024  packed+OpenMP          20       0.0136       0.0207     158.41    2.2e-15
+  2048  packed+OpenMP           3       0.2576       0.3759      66.67    3.0e-15
+  4096  packed+OpenMP           3       1.9329       2.1289      71.09    4.2e-15

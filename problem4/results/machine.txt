@@ -1,0 +1,9 @@
+Wed Dec 16 20:49:34 JST 2026
+Darwin 25.6.0 arm64
+Apple M3
+Mac15,12
+P-cores: 4, E-cores: 4
+memory: 16 GiB
+ lowpowermode         0
+Now drawing from 'Battery Power'
+Apple clang version 21.0.0 (clang-2100.3.34.2)

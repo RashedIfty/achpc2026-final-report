@@ -1,0 +1,7 @@
+fft
+fft_O0
+fft_O2
+fft_count
+results/*.bin
+*.o
+.DS_Store

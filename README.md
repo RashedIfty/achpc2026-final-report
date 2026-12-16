@@ -8,5 +8,6 @@ Author: Ifty Rashedul Arefin (202620721)
 | Folder | Problem |
 |---|---|
 | [`problem1/`](problem1/) | Operation counts of the DFT and FFT, FFT implementations in C, and timing of a 65536-point double-complex FFT |
+| [`problem2/`](problem2/) | Cache blocking for C = AB: largest sub-matrix and smallest padding for a 12-way 1.5 MiB cache, checked with a cache simulator |
 
 Each folder has its own README with build instructions and results.

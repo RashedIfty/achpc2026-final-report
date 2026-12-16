@@ -1,0 +1,61 @@
+cache: 12-way, 1536 KiB, 64-byte lines, 2048 sets (128 KiB per way)
+matrix: N = 131072, row = 1024 KiB; block 264 x 264 = 544 KiB per matrix, 1633 KiB for A, B, C
+
+no padding p <= 4096 fits: the three blocks need more lines than the cache has
+
+Lines per set for the three blocks (capacity 12 per set)
+     p      lines  min/set  max/set   overfull  fits
+     0      26136        0      528         66    no
+     1      26829        0      271        130    no
+     2      26730        0      267        192    no
+     3      26829        0      182        256    no
+     4      26532        0      134        318    no
+     5      26829        0      109        381    no
+     6      26730        0       90        444    no
+     7      26829        0       78        507    no
+     8      26136        0       66        569    no
+     9      26829        0       61        633    no
+    10      26730        0       54        695    no
+    11      26829        0       50        759    no
+    12      26532        0       46        821    no
+    13      26829        0       42        884    no
+    14      26730        0       40        947    no
+    15      26829        0       37       1010    no
+    16      26136        0       33       1072    no
+    24      26136        0       22        783    no
+    32      26136        8       26       1055    no
+    40      26136        6       21       1294    no
+    48      26136        5       17       1135    no
+    56      26136        4       15       1638    no
+    64      26136       12       22        650    no
+    72      26136       10       19        695    no
+    80      26136        9       17       1198    no
+    88      26136        9       15        845    no
+    96      26136       10       18       1117    no
+   104      26136       10       16       1126    no
+   112      26136        8       15       1309    no
+   120      26136        8       14       1418    no
+   128      26136       12       21        522    no
+   192      26136       12       17        830    no
+   256      26136       12       23        638    no
+   320      26136       12       16        962    no
+   384      26136       12       18        830    no
+   448      26136       12       16       1046    no
+   512      26136        8       26       1056    no
+
+All paddings 1 <= p <= 2048 for which the blocks fit:
+
+
+LRU simulation of C_IJ += A_IK B_KJ (run twice)
+     p  pass-1 misses  pass-2 misses
+     0        2317392        2317392
+     1        2374893        2374870
+     8        2276825        2276603
+    16        2235532        2235088
+    32          26136          17076
+    56          26136          15436
+    64          26136           6240
+   128          26136           5216
+   192          26136           7680
+   256          26136           6144
+   512          26136           9240

@@ -44,7 +44,9 @@ OMP_NUM_THREADS=4 ./mm omp 2048
 ## Results (Apple M3, MacBook Air; cores ran at 2.15 GHz during all measurements)
 
 Theoretical peak of one performance core: 16 flops/cycle x 2.15 GHz = 34.4 GFLOPS.
-Measured peak with `peak.c`: 33.5 GFLOPS on one thread, up to 178 GFLOPS on 8 threads.
+Measured peak with `peak.c` (best of three runs, `results/peak_run*.txt`): 33.9 GFLOPS on one thread,
+136.3 GFLOPS on 4 threads (the 4 performance cores) and 208.6 GFLOPS on 8 threads. Single runs can be
+much lower when other programs interrupt the threads, so only the best of several runs is used.
 
 | Version | n = 256 | 512 | 1024 | 2048 | 4096 | % of peak |
 |---|---:|---:|---:|---:|---:|---:|
@@ -52,6 +54,6 @@ Measured peak with `peak.c`: 33.5 GFLOPS on one thread, up to 178 GFLOPS on 8 th
 | ikj | 8.63 | 8.61 | 8.56 | 8.49 | | 25 |
 | tiled | 8.21 | 7.06 | 6.15 | 6.96 | 6.61 | 18 to 24 |
 | **packed (1 thread)** | 32.29 | **33.02** | 32.37 | 31.64 | 31.74 | **92 to 96** |
-| **packed+OpenMP (8)** | 99.37 | **171.91** | 160.04 | 154.13 | 90.70 | 51 to 97 (of 178) |
+| **packed+OpenMP (8)** | 99.37 | **171.91** | 160.04 | 154.13 | 90.70 | 43 to 82 (of 208.6) |
 
 GFLOPS, best run (`results/mm.txt`). All results pass the check with a relative error below 5e-15.
